@@ -22,7 +22,7 @@ Splitsum, a Splitwise clone, is an application that makes it easy to split bills
 - (questions: handling email? send out?)
 
 
-### 4. Expenses (01/29/2020, 2 days)
+### 4. Expenses (01/26/2020, 3 days)
 - Placeholder "Settle up" button with a pop-up upon clicking
 - "Add an expense" functionality; pop-up with form with following fields:
   - friend name (either auto-fill or a drop down menu)
@@ -37,7 +37,7 @@ Splitsum, a Splitwise clone, is an application that makes it easy to split bills
 - After saving, ability to edit expense item and update with new information. 
 - Displays balance on right bar on each friend's page.
 
-### 5. Transaction History (01/29/2020, 2 day)
+### 5. Transaction History (01/28/2020, 2 day)
 - Create "All expenses" tab on side bar; upon clicking, displays current user's history of transactions.
 - Dashboard calculates total amount user owes and amount owe to user by a list of friends names. 
 - Each friends page shows history of transactions with friend
