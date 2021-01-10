@@ -9,6 +9,7 @@ Splitsum, a Splitwise clone, is an application that makes it easy to split bills
 - Users can use a demo login to try the site.
 - Users can't use certain features without logging in (view dashboard, add friends, add expenses, add comments to expenses).
 - Create landing page.
+- (question: handling "Recent Activity")
 
 ### 3. Friending (01/21/2020, 2 days)
 - A side bar with a list of friends
@@ -34,6 +35,7 @@ Splitsum, a Splitwise clone, is an application that makes it easy to split bills
 - Upon saving, to calculate and populate amount paid and amount owed for all users.
   - updates dashboard, all, and individual friends pages.
 - After saving, ability to edit expense item and update with new information. 
+- Displays balance on right bar on each friend's page.
 
 ### 5. Transaction History (01/29/2020, 2 day)
 - Create "All expenses" tab on side bar; upon clicking, displays current user's history of transactions.
@@ -42,6 +44,7 @@ Splitsum, a Splitwise clone, is an application that makes it easy to split bills
 - With each listed expense, able to show details of expense when clicked. 
   - Shows details of users and amount owed.
   - Allows for adding of comments.
+- Displays total balance on right bar in "All expenses" page.
 
 ### 6. Comments (01/29/2020, 1 day)
 - In each expense detail, to display text box to post comment.
@@ -52,9 +55,25 @@ Splitsum, a Splitwise clone, is an application that makes it easy to split bills
 ### 7. Production README (01/29/2020, 0.5 days)
 
 ### Bonus 1. Groups
-  + Users can search for other users through text to see that user's profile
+- User able to create group and add friends to group.
+- Add group option in all "add an expense" forms.
+- New category in the side bar, listing user's groups.
+- Each group item shows a list of expenses associate with group. 
+- Each group item displays users who are in the group in the right bar.
 
 ### Bonus 2. Fake "checkout"
 - Assuming this is the "Settle up" button and functionality?
-- 
+- Users able to record a cash payment.
+  - Upon saving, updates amounts owed among users.
+- Option to link to PayPal account to do transfers.
+
+### Bonus 3. Integrating APIs
+- Ideas for learning how to use external APIs: 
+  - Option to  log-in using users' existing Facebook / Google / AppleID accounts. 
+  - Using Yelp / Google API to tag restaurant locations where expense happened. Display map.
+  - Using PayPal (Venmo?) / Stripe / Square(Cash app?) API to allow payments between users
+  - Re-appropriate the idea of "groups" to become "gifts" where friends can come together to split the cost of a gift. Use Amazon API to bring in a gift item, and to split the cost evenly to all friends in the gift group. 
+
+
+
 
