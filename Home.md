@@ -1,6 +1,6 @@
 Welcome to the Splitsum wiki!
 
-# Splitsum 
+# Splitsum Design Documents
 
 * MVP List
 * Schema
