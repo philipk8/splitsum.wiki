@@ -37,7 +37,6 @@
 | `paid_by_id`           | integer    | not null              |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-| `region`   | string | (bonus) optional |
 * do default values go here too? should I set category?
 * allow nulls for description to allow user to input quickly; can edit later
 * currency datatype: money, decimal, numeric? use scale and precision? 
