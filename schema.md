@@ -3,17 +3,14 @@
 ## `users`
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
-| `id`              | integer   | not null, primary key, indexed |
+| `id`              | integer   | not null, primary key |
 | `username`        | string    | not null, indexed, unique      |
 | `email`           | string    | not null, indexed, unique      |
 | `password_digest` | string    | not null, unique               |
 | `session_token`   | string    | not null, indexed, unique      |
-| `activatable_id`        | integer    | optional, indexed, foreign key       |
-| `activatable_type`        | string    | optional     |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-* `presentation_url` is the url from which participants can respond to a user's active poll / survey
-* `activatable_id`/`type` represents a polymorphic belongs_to association with the user's active poll / survey (if I merge polls / surveys would not to be polymorphic)
+* decided not to have avatar images for users; if i'd like an icon eventually, may just take the first letter of their names and make a circle icon out of it
 
 ## `polls`
 | column name     | date type | details                        |
