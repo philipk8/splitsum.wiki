@@ -23,6 +23,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * indexed on [`user_id`, `friend_id`], unique: true
+* how is invite going to be confirmed? email link? 
 
 ## `expenses`
 | column name     | date type | details                        |
