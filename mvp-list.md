@@ -37,7 +37,7 @@ Splitsum, a Splitwise clone, is an application that makes it easy to split bills
 - After saving, ability to edit expense item and update with new information. 
 - Displays balance on right bar on each friend's page.
 
-### 5. Transaction History (01/28/2020, 2 day)
+### 5. Transaction History (01/28/2020, 2 days)
 - Create "All expenses" tab on side bar; upon clicking, displays current user's history of transactions.
 - Dashboard calculates total amount user owes and amount owe to user by a list of friends names. 
 - Each friends page shows history of transactions with friend
