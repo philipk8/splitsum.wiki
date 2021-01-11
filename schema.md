@@ -4,13 +4,14 @@
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key |
-| `username`        | string    | not null, indexed, unique      |
+| `name`        | string    | not null      |
 | `email`           | string    | not null, indexed, unique      |
 | `password_digest` | string    | not null, unique               |
 | `session_token`   | string    | not null, indexed, unique      |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-* decided not to have avatar images for users; if i'd like an icon eventually, may just take the first letter of their names and make a circle icon out of it
+* decided not to have avatar images for users; if i'd like an icon eventually, may just take the first letter of their names and make a circle icon out of it.
+* name to be unique only in the friends table, where it's unique on the [user_id, friend_id] level. 
 
 ## `polls`
 | column name     | date type | details                        |
