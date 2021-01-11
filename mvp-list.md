@@ -30,7 +30,6 @@ Splitsum, a Splitwise clone, is an application that makes it easy to split bills
   - description 
   - amount
   - paid by who (button with drop down)
-  - split method (default equally) 
 - "Add an expense" shows and works on dashboard page, all expenses page, as well as on individual friends page.
 - Upon saving, to calculate and populate amount paid and amount owed for all users.
   - Updates dashboard, all, and individual friends pages.
