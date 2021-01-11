@@ -22,7 +22,7 @@
 | `invite_confirmed`      | boolean  | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-* indexed on ['user_id`, `friend_id`], unique: true
+* indexed on `[user_id, friend_id]`, unique: true
 
 ## `expenses`
 | column name     | date type | details                        |
