@@ -11,34 +11,23 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * decided not to have avatar images for users; if i'd like an icon eventually, may just take the first letter of their names and make a circle icon out of it.
-* name to be unique only in the friends table, where it's unique on the [user_id, friend_id] level. 
+* name to be unique only in the friends table, where it's unique on the [`user_id`, `friend_id`] level. 
 
-## `polls`
+## `friends`
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
-| `id`              | integer   | not null, primary key, indexed |
-| `title`           | string    | not null    |
-| `type`           | string    | not null               |
-| `ord`           | integer    | not null               |
-| `locked`           | boolean    | not null, default false               |
-| `allow_changes`       | boolean    | not null, default true      |
-| `allow_anonymous`     | boolean   | not null, default false | 
-| `num_responses_allowed`       | integer    | not null, default 1      |
-| `user_id`        | integer    | not null, indexed, foreign key      |
-| `group_id`       | integer    | not null, indexed, foreign key      |
+| `id`              | integer   | not null, primary key |
+| `user_id`        | integer    | not null, indexed with friend_id, foreign key      |
+| `friend_id`       | integer    | not null, indexed with user_id, foreign key      |
+| `invite_confirmed`      | boolean  | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-| `image_url`           | string    | (bonus), optional              |
-| `survey_id`       | integer    | (bonus) optional, indexed, foreign key / possibly self-join      |
-| `current_run_id`       | integer    | (bonus) indexed, foreign key      |
-* `current_run_id` points to the run that responses to a poll at any given moment should belong to
-* type: the type of poll, such as word choice, open-ended, clickable image, or possibly survey 
-* ord: location / index of poll within group
+* indexed on ['user_id`, `friend_id`], unique: true
 
-## `answer_options`
+## `expenses`
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
-| `id`              | integer   | not null, primary key, indexed |
+| `id`              | integer   | not null, primary key |
 | `key`           | string    | not null    |
 | `body`           | string    | not null    |
 | `correct`           | boolean    | not null, default false              |
