@@ -48,10 +48,10 @@
       },
       13: {
         id: 13,
-        author_id: 3,
+        author_id: 2,
         category: "rent",
         description: "rent for month of march",
-        amount: 1500,
+        amount: 5500,
       },
       20: {
         id: 20,
