@@ -38,30 +38,27 @@
         invite_confirmed: true,
       }
     },
-    expenses: {
+    expense_detail: {
       7: {
         id: 7,
-        author_id: 3,
         category: "utilities",
         description: "utilities for month of december",
         amount: 100.00,
       },
       13: {
         id: 13,
-        author_id: 2,
         category: "rent",
         description: "rent for month of march",
         amount: 5500,
       },
       20: {
         id: 20,
-        author_id: 1,
         category: "food and beverage",
         description: "birthday dinner for Kate",
         amount: 120,
       },
     },
-    expense_ledger: {
+    expenses: {
       1: {
         id: 1
         expense_id: 20,
@@ -89,17 +86,17 @@
     comments: {
       30: {
         id: 30
-        expense_id: 13,
-        commenter_id: 1,
-        body: "expect payment on monday!"
-      },
+        expense_id: 20,
+        commenter_id: 3,
+        body: "will pay you back for kates birthday dinner!"
+      }, // colin will pay michael back
       31: {
         id: 31
         expense_id: 13,
         commenter_id: 3,
-        body: "thanks for paying first!"
+        body: "thanks for paying our rent first!"
       }
-      // colin and michael comment on rent payment by kate
+      // colin thanks kate for paying rent first
     }
   },
 
