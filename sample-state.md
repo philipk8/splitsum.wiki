@@ -18,7 +18,7 @@
         email: "colin-jost@zmail.com",
       }
     },
-    friends: {
+    friendships: {
       10: {
         id: 10,
         user_id: 1,
