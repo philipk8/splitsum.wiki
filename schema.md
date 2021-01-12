@@ -30,18 +30,29 @@
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key |
 | `author_id`           | integer    | not null, foreign key, indexed    |
-| `split_friend_id`           | integer    | not null, foreign key, indexed    |
-| `category`           | string    | not null, default: general              |
+| `category`        | string    | not null, default: general    |
 | `description`        | string    |     |
 | `amount`           | decimal    | not null              |
-| `paid_by_id`           | integer    | not null              |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * do default values go here too? should I set category?
 * allow nulls for description to allow user to input quickly; can edit later
 * currency datatype: money, decimal, numeric? use scale and precision? 
+* leaving out date option for user 
+
+## `expense_ledger`
+| column name     | date type | details                        |
+|-----------------|:-----------|:--------------------------------|
+| `id`              | integer   | not null, primary key |
+| `expense_id`           | integer    | not null, foreign key, indexed    |
+| `author_id`           | integer    | not null, foreign key, indexed    |
+| `friend_id`           | integer    | not null, foreign key, indexed    |
+| `paid_by_id`           | integer    | not null              |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 * default value for paid_by_id?
-* leaving out date and other ways of splitting (will always be split evenly)
+* leaving out other ways of splitting (will always be split evenly)
+* leave amounts in the expense table; this is just to map relationships per expense; extracted out of expense table. Expense table to just hold details of each expense.
 
 ## `comments`
 | column name     | date type | details                        |
