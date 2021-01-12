@@ -26,11 +26,10 @@
 * how is invite going to be confirmed? email link? 
 * by naming `user_id` and `friend_id` and not `friend_1` and `friend_2`, it means it's not a two way relationship. A current user can add a friend to their page, but the friend need not have the current user as a friend on their page. 
 
-## `expenses`
+## `expense_detail`
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key |
-| `author_id`           | integer    | not null, foreign key, indexed    |
 | `category`        | string    | not null, default: general    |
 | `description`        | string    |     |
 | `amount`           | decimal    | not null              |
@@ -40,8 +39,9 @@
 * allow nulls for description to allow user to input quickly; can edit later
 * currency datatype: money, decimal, numeric? use scale and precision? 
 * leaving out date option for user 
+* this table just holds the details of each expense, including amounts.
 
-## `expense_ledger`
+## `expenses`
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key |
@@ -53,7 +53,6 @@
 | `updated_at`      | datetime  | not null                       |
 * default value for paid_by_id?
 * leaving out other ways of splitting (will always be split evenly)
-* leave amounts in the expense table; this is just to map relationships per expense; extracted out of expense table. Expense table to just hold details of each expense.
 
 ## `comments`
 | column name     | date type | details                        |
