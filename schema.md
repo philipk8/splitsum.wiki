@@ -48,7 +48,7 @@
 | `expense_id`           | integer    | not null, foreign key, indexed    |
 | `author_id`           | integer    | not null, foreign key, indexed    |
 | `expense_friend_id`           | integer    | not null, foreign key, indexed    |
-| `paid_by_id`           | integer    | not null              |
+| `paid_by_id`           | integer    | not null, foreign key, indexed              |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * default value for paid_by_id?
