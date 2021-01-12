@@ -46,7 +46,7 @@
 | `id`              | integer   | not null, primary key |
 | `expense_id`           | integer    | not null, foreign key, indexed    |
 | `author_id`           | integer    | not null, foreign key, indexed    |
-| `friend_id`           | integer    | not null, foreign key, indexed    |
+| `expense_friend_id`           | integer    | not null, foreign key, indexed    |
 | `paid_by_id`           | integer    | not null              |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
