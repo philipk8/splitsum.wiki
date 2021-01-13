@@ -1,0 +1,1 @@
+Splitsum, a Splitwise clone, is an application that makes it easy to split bills with friends and family.
