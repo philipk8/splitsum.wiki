@@ -9,7 +9,7 @@ Splitsum, a Splitwise clone, is an application that makes it easy to split bills
 - Users can use a demo login to try the site.
 - Users can't use certain features without logging in (view dashboard, add friends, add expenses, add comments to expenses).
 - Create landing page.
-- (question: handling "Recent Activity")
+- "Recent Activity" will exist as a button on the page below "Dashboard" but will have no functionality for now. Consider for bonus later.
 
 ### 3. Friending (01/21/2020, 2 days)
 - A side bar with a list of friends
