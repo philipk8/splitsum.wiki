@@ -19,7 +19,6 @@
 | `id`              | integer   | not null, primary key |
 | `user_id`        | integer    | not null, indexed with friend_id, foreign key      |
 | `friend_id`       | integer    | not null, indexed with user_id, foreign key      |
-| `invite_confirmed`      | boolean  | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * indexed on [`user_id`, `friend_id`], unique: true
