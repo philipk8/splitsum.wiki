@@ -13,17 +13,14 @@ Splitsum, a Splitwise clone, is an application that makes it easy to split bills
 
 ### 3. Friending (01/21/2020, 2 days)
 - A side bar with a list of friends
-  - Upon clicking on friend name, to display list of expenses between current user and friend.
+  - Upon clicking on friend name, to display list of expenses between current user and friend. There will be no "invite pending" tag next to the name.
   - User is then able to add an expense specific to user and friend
-- Users can add a friend via entering a form in side bar. This form takes an email address. Upon sending off email, also adds the username to friends list immediately. 
-  - Optional: include a "+ add" functionality on friend's list header with a pop-up box to enter email address.
-- Users can remove friend button on friend's page (right side).
-- Users able to see which friends have not confirmed friend request with "invite pending".
-- (questions: handling email? send out?)
-
+- Users can add a friend via a form in side bar. Instead of saying "Invite Friends", it will say "Add Friends". The form field will be a drop down menu of existing users in the database. Button would say "Add" instead of "Send Invite" 
+  - Will not include a "+add" in the Friends list header.
+- Users can remove friend button on friend's page (right side bar).
 
 ### 4. Expenses (01/26/2020, 3 days)
-- Placeholder "Settle up" button with a pop-up upon clicking
+- Placeholder "Settle up" button with a pop-up upon clicking. No functionality added to this button.
 - "Add an expense" functionality; pop-up with form with following fields:
   - friend name (either auto-fill or a drop down menu)
   - category (with associated icon; drop down fixed categories)
