@@ -24,12 +24,12 @@ Main component:
   - `SignupForm`
 - `/login`
   - `LoginForm`
-- `all`
+- `/all`
   - `ExpensesIndex`
     - `ExpensesIndexItem`
       - `CommentsIndex`
         - `CommentsIndexItem`
-- `friends/:id`
+- `/friends/:id`
   - `ExpensesIndex`
     - `ExpensesIndexItem`
       - `CommentsIndex`
