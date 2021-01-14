@@ -25,7 +25,7 @@
 * how is invite going to be confirmed? email link? 
 * by naming `user_id` and `friend_id` and not `friend_1` and `friend_2`, it means it's not a two way relationship. A current user can add a friend to their page, but the friend need not have the current user as a friend on their page. 
 
-## `expenses_detail`
+## `expenses_details`
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key |
