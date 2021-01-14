@@ -2,23 +2,37 @@
 Our components are organized as follows:
 - `Root`
   - `App`
-    - `NavBar`
+    - `NavBar` [a logo and the user icon with login and logout functions]
+    - `LeftBar` [persists when logged-in; most of the navigation controls here]
+      - `FriendsIndex` [list of friends added by current user]
+      - `UsersIndex` [for the search box]
+    - `RightBar` [persists when logged-in; sum of balance; display remove button when on users' page]
+    - `AddExpense` [modal functionality via a `Add Expense` button that persists on all pages when logged in]
+      - `FriendsIndex`[list of friends to pick from]
     - (main component goes here)
-    - `Footer`
+    - [no footer except for the `Feedback` pop-up in the bottom left corner; considering to leave out this functionality]
 
 Main component: 
 
 - `/`
   - [landing page if not logged in]
-  - Splash 
+  - `Splash` 
 - `/dashboard`
-  - UserSummary 
   - [landing page if logged in]
-    - 
+  - `UserSummary`[like a user profile; a summary of their owings]
 - `/signup`
-  - SessionForm
-- `login`
-  - LoginForm
-- `
+  - `SignupForm`
+- `/login`
+  - `LoginForm`
+- `all`
+  - `ExpensesIndex`
+    - `ExpensesIndexItem`
+      - `CommentsIndex`
+        - `CommentsIndexItem`
+- `friends/:id`
+  - `ExpensesIndex`
+    - `ExpensesIndexItem`
+      - `CommentsIndex`
+        - `CommentsIndexItem` 
 
 
