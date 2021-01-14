@@ -7,7 +7,7 @@ Our components are organized as follows:
       - `FriendsIndex` [list of friends added by current user]
       - `UsersIndex` [for the search box]
     - `RightBar` [persists when logged-in; sum of balance; display remove button when on users' page]
-    - `AddExpense` [modal functionality via a `Add Expense` button that persists on all pages when logged in]
+    - `AddExpense` [modal functionality via a "Add Expense" button that persists on all pages when logged in]
       - `FriendsIndex`[list of friends to pick from]
     - (main component goes here)
     - [no footer except for the `Feedback` pop-up in the bottom left corner; considering to leave out this functionality]
