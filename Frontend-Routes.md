@@ -1,6 +1,6 @@
 ## Frontend Routes
 
-**Note: I changed my table names to `expenses_details` and `expenses_groups` as I think it reflects its information better. No change in columns and column names. I intend to then join both tables as needed to get a combined [AS `expenses`] table to get most of the information I need in this app. 
+**Note (left here as I think this page will be reviewed next): I changed my table names to `expenses_details` and `expenses_groups` as I think it reflects its information better. No change in columns and column names. I intend to then join both tables as needed to get a combined [AS `expenses`] table to get most of the information I need in this app. 
 
 Our components are organized as follows:
 - `Root`
