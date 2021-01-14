@@ -38,7 +38,7 @@
         invite_confirmed: true,
       }
     },
-    expenses: {
+    expenses_details: {
       7: {
         id: 7,
         category: "utilities",
@@ -61,7 +61,7 @@
         amount: 120,
       },
     },
-    expense_groups: {
+    expenses_groups: {
       1: {
         id: 1
         expense_id: 20,
