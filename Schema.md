@@ -31,6 +31,7 @@
 | `id`              | integer   | not null, primary key |
 | `category`        | string    | not null, default: general    |
 | `description`        | string    |     |
+| `notes`        | string    |     |
 | `amount`           | decimal    | not null              |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
