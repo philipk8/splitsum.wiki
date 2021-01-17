@@ -23,19 +23,16 @@
         id: 10,
         user_id: 1,
         friend_id: 3,
-        invite_confirmed: false,
       },
       11: {
         id: 11,
         user_id: 1,
         friend_id: 2,
-        invite_confirmed: true,
       },
       15: {
         id: 15,
         user_id: 3,
         friend_id: 2,
-        invite_confirmed: true,
       }
     },
     expenses_details: {
