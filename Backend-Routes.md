@@ -23,7 +23,7 @@
 - `POST /api/expenses` - add a new expense
 - `PATCH /api/expenses` - edit an expense
 - `DELETE /api/expenses/:id `- remove an expense
-- [`expenses` and `expense_groups` joins table used]
+- [`expenses_details` and `expenses_groups` joins table used]
 
 ### `comments`
 - `GET /api/expenses/:expense_id/comments` - returns comments on an expense item
