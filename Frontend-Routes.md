@@ -12,6 +12,7 @@ Our components are organized as follows:
     - `RightBar` [persists when logged-in; sum of balance; display remove button when on users' page]
     - `AddExpense` [modal functionality via a "Add Expense" button that persists on all pages when logged in]
       - `FriendsIndex`[list of friends to pick from]
+      - `AddExpenseNotes` [notes tied to expense item]
     - (main component goes here)
     - [no footer except for the `Feedback` pop-up in the bottom left corner; considering to leave out this functionality]
 
