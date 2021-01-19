@@ -29,6 +29,7 @@
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key |
+| `author_id`              | integer   | not null, foreign key, indexed |
 | `category`        | string    | not null, default: general    |
 | `description`        | string    |     |
 | `notes`        | string    |     |
@@ -46,8 +47,7 @@
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key |
 | `expense_id`           | integer    | not null, foreign key, indexed    |
-| `author_id`           | integer    | not null, foreign key, indexed    |
-| `expense_friend_id`           | integer    | not null, foreign key, indexed    |
+| `split_with_id`           | integer    | not null, foreign key, indexed    |
 | `paid_by_id`           | integer    | not null, foreign key, indexed              |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
